@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: CC0-1.0
+
+# Extensionless test and benchmark binaries
+test_*
+bench_*
+!test_*.*
+!bench_*.*
+
+# Build directory and compiled artifacts
+build/
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.gcda
+*.gcno
+*.gcov
+coverage.info
+
+# Python bytecode cache
+__pycache__/
+*.py[cod]
+
+# OS metadata
+.DS_Store
